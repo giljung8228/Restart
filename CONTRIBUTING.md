@@ -1,0 +1,80 @@
+# Contributing
+
+## 1. Code Convention
+
+- Java 기본 네이밍 규칙을 준수한다.
+- 이름은 짧고 명확하게 작성한다.
+- 클래스에서 표현한 의미를 반복하지 않는다.
+- 의미 없는 축약어를 사용하지 않는다.
+- 하나의 메서드는 하나의 책임을 가진다.
+- 불필요한 주석과 중복 코드를 지양한다.
+- 필요한 만큼만 설계하고 추상화한다.
+
+## 2. Commit Convention
+
+- 기능 및 작업 단위로 커밋한다.
+- 변경 내용을 짧고 명확하게 작성한다.
+- 관련 없는 작업을 하나의 커밋에 포함하지 않는다.
+
+### Format
+
+type: 작업 내용
+
+### Type
+
+| Type | Description |
+|---|---|
+| feat | 기능 추가 |
+| fix | 버그 수정 |
+| refactor | 코드 구조 개선 |
+| test | 테스트 추가 및 수정 |
+| docs | 문서 변경 |
+| chore | 환경 설정 |
+| style | 코드 포맷 변경 |
+| perf | 성능 개선 |
+
+### Example
+
+- feat: 회원가입 구현
+- fix: 중복 가입 오류 수정
+- refactor: 회원 조회 개선
+- test: 회원가입 테스트 추가
+
+## 3. Branch Convention
+
+| Branch | Description |
+|---|---|
+| main | 안정화된 코드 |
+| develop | 개발 코드 통합 |
+| feature/Restart-{issueNumber} | 작업 브랜치 |
+
+- 작업 브랜치는 develop에서 생성한다.
+- Issue 번호를 기준으로 브랜치 이름을 작성한다.
+- main, develop에 직접 커밋하지 않는다.
+- PR을 통해 코드를 병합한다.
+- 병합이 완료된 작업 브랜치는 삭제한다.
+
+### Example
+
+- feature/Restart-1
+- feature/Restart-2
+- feature/Restart-3
+
+## 4. Development Workflow
+
+1. 요구사항 정의
+2. Issue 생성
+3. 작업 브랜치 생성
+4. 설계 및 구현
+5. 테스트
+6. Commit 및 Push
+7. PR 생성
+8. 코드 리뷰
+9. Merge
+
+## 5. Pull Request
+
+- 하나의 PR에는 하나의 작업을 포함한다.
+- 관련 Issue를 연결한다.
+- 변경 사항과 테스트 결과를 작성한다.
+- 코드 검토 후 병합한다.
